@@ -1,1 +1,1 @@
-Welcome to the dynamites-ecomm-be wiki!
+These EPICs provide a clear and comprehensive framework for the development of the e-commerce web application, covering all the essential features and functionalities required for buyers, vendors, and administrators. Each EPIC will be further broken down into user stories, tasks, and acceptance criteria during the development process.
